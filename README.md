@@ -9,7 +9,7 @@ Basic Setup
 - Install GNU stow - `brew install stow`, `apt install stow`, etc.
 - Clone this Git repo.
 - `cd dotfiles`
-- `stow --dotfiles --target=~`
+- `make setup`
 
 The structure from this repo will now be symlinked into your home directory.
 
