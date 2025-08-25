@@ -1,0 +1,23 @@
+# iTerm2 shell integration - 2021-11-04
+test -e "${HOME}/.iterm2_shell_integration.bash" && source "${HOME}/.iterm2_shell_integration.bash"
+
+
+##
+# Your previous /Users/brian/.profile file was backed up as /Users/brian/.profile.macports-saved_2021-11-01_at_22:34:37
+##
+
+# MacPorts Installer addition on 2021-11-01_at_22:34:37: adding an appropriate PATH variable for use with MacPorts.
+export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
+# Finished adapting your PATH environment variable for use with MacPorts.
+
+# Unify scripts - 2021-11-04
+source ~/.bashrc
+
+
+
+# Added by Toolbox App
+export PATH="$PATH:/Users/brian/Library/Application Support/JetBrains/Toolbox/scripts"
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/brian/.cache/lm-studio/bin"
+# End of LM Studio CLI section
+
